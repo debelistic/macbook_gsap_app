@@ -1,4 +1,4 @@
-import { navItems } from "../constants";
+import { navLinks } from "../constants";
 
 const Navbar = () => {
     return (
@@ -8,11 +8,9 @@ const Navbar = () => {
 
                 <ul>
                     {
-                        navItems.map((item, i) => (
+                        navLinks.map((item, i) => (
                             <li key={`navItem-${i}-${item.link}`}>
-                                <a href={item.link}>{
-                                    item.label
-                                }</a>
+                                <a href={item.link}>{item.label}</a>
                             </li>
                         ))
                     }
