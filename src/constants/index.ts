@@ -1,3 +1,15 @@
+
+
+
+type ImagePosition = {
+  id: string;
+  left?: number;
+  right?: number;
+  bottom?: number;
+  scale?: number;
+  transform?: string;
+}
+
 const navLinks = [
     { label: "Store", link: "/store" },
     { label: "Mac", link: "/mac" },
@@ -36,7 +48,7 @@ const performanceImages = [
     { id: "p7", src: "/performance7.png" },
 ];
 
-const performanceImgPositions = [
+const performanceImgPositions: ImagePosition[] = [
     {
         id: "p1",
         left: 5,
