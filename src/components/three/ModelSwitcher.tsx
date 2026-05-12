@@ -2,7 +2,9 @@ import { PresentationControls } from "@react-three/drei";
 import { useRef } from "react";
 import * as THREE from "three";
 import gsap from "gsap";
+// @ts-ignore
 import { Model as Macbook14 } from "../models/Macbook-14"
+// @ts-ignore
 import { Model as Macbook16 } from "../models/Macbook-16"
 import { useGSAP } from "@gsap/react";
 

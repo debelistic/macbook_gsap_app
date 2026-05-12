@@ -5,6 +5,7 @@ import clsx from "clsx"
 import { Html } from "@react-three/drei"
 import { Suspense, useEffect, useRef } from "react"
 import type { Group } from "three"
+// @ts-ignore
 import { Model as Macbook } from "./models/Macbook"
 import { useMediaQuery } from "react-responsive"
 import useMacbookStore from "../store"
