@@ -48,8 +48,8 @@ const ModelScroll = () => {
     const timeline = gsap.timeline({
       scrollTrigger: {
         trigger: "#f-canvas",
-        start: "top top",
-        end: "bottom top",
+        start: "top center",
+        end: "bottom bottom",
         scrub: 1,
       }
     })
